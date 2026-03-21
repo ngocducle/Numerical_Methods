@@ -8,6 +8,12 @@ real(8) :: det
 real(8),dimension(2) :: Xold,Xnew,F 
 real(8),dimension(2,2) :: J
 
+! Newton method to solve for the nonlinear system of equations
+! x**2 + y**2 - 4x = 0 
+! y**2 + 2x - 2 = 0 
+! 
+! with initial guess: x0 = 0.5d0, y0 = 1.0d0 
+
 ! The inital values 
 x0 = 0.5d0 
 y0 = 1.0d0 
