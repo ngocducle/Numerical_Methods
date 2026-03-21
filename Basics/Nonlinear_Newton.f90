@@ -46,7 +46,7 @@ do n = 1,4
     Xold = Xnew 
 
     ! Print the result 
-    print*,'Iteration ',n,': x(',n,') = ',Xnew(1),'     y(',n,') = ',Xnew(2)
+    write(*,'(A,i4,A,i4,A,f18.14,A,i4,A,f18.14)') 'Iteration ',n,': x(',n,') = ',Xnew(1),'     y(',n,') = ',Xnew(2)
     
 end do ! n-loop 
 
