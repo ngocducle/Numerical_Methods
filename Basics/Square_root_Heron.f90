@@ -9,7 +9,7 @@ real(8) :: x0,xold,xnew
 real(8) :: tol,epsilon 
 
 ! The number to take square root 
-c = 2.0d0 
+c = 10.0d0 
 write(*,'(A,f16.12)') 'The number to take square root c = ',c
 
 ! Tolerance
@@ -18,7 +18,7 @@ write(*,'(A,f16.12)') 'Tolerance tol = ',tol
 
 ! Initial guess 
 n = 0
-x0 = 1.5
+x0 = 2.0
 write(*,'(A,f16.12)') 'Initial guess x0 = ',x0
 
 ! Initialize epsilon = 1 
